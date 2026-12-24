@@ -2,7 +2,7 @@
 
 **Aid, Emergency Guides, & Information System**
 
-Offline emergency reference for first aid, survival facts, maps, wild food and radio. It runs in a browser from a folder or a USB stick. No network. No install. No server.
+Offline emergency reference for first aid, survival facts, maps, wild food and radio. Version 1.0, December 2026. It runs in a browser from a folder or a USB stick. No network. No install. No server.
 
 **Full guide, screens, limits and download steps: [project-aegis-offline.github.io](https://project-aegis-offline.github.io/)**
 
@@ -16,7 +16,7 @@ AEGIS is built for reading, searching and printing stored text. It is not a chat
 
 ## What is inside
 
-Version 1.0 (December 2026) has six modules:
+AEGIS has six modules:
 
 | Module | What it holds |
 | --- | --- |
@@ -40,7 +40,7 @@ AEGIS is plain files opened by your browser:
 ```text
 aegis/
   index.html
-  assets/   styles, scripts, fonts
+  assets/   styles, scripts
   data/     articles, guides, food, radio, map
   vendor/   Leaflet map engine
 ```
@@ -92,7 +92,7 @@ Version 1.0 checks:
 
 - `python3 tools/verify_offline.py` passes: all local references exist, with no remote loads, network APIs or external requests.
 - Browser smoke test: 109 of 109 checks pass in Chromium and 109 of 109 in Firefox, over HTTP, over `file://` and at 390 x 844 pixels.
-- Deep audit: 325 of 325 checks pass on Chromium and 324 of 326 on Firefox. The 2 known Firefox gaps are PDF heading-orphan checks.
+- Deep audit: 325 of 325 checks pass on Chromium and 324 of 326 on Firefox. The known Firefox gap causes 2 PDF heading-orphan failures.
 
 Full results and rebuild steps: [app README](https://github.com/Project-AEGIS-Offline/Project-AEGIS/blob/main/README.md), [How it works](https://project-aegis-offline.github.io/#how) and [Source](https://project-aegis-offline.github.io/#source).
 
