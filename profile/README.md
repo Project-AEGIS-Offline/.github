@@ -92,7 +92,7 @@ Version 1.0 checks:
 
 - `python3 tools/verify_offline.py` passes: all local references exist, with no remote loads, network APIs or external requests.
 - Browser smoke test: 109 of 109 checks pass in Chromium and 109 of 109 in Firefox, over HTTP, over `file://` and at 390 x 844 pixels.
-- Deep audit: 325 of 325 checks pass on Chromium and 324 of 326 on Firefox. The known Firefox gap causes 2 PDF heading-orphan failures.
+- Deep audit: 325 of 325 checks pass on Chromium and 326 of 326 on Firefox. Headings stay with their content: 0 orphan headings in Chromium and Firefox, checked on A4 and Letter.
 
 Full results and rebuild steps: [app README](https://github.com/Project-AEGIS-Offline/Project-AEGIS/blob/main/README.md), [How it works](https://project-aegis-offline.github.io/#how) and [Source](https://project-aegis-offline.github.io/#source).
 
