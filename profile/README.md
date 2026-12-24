@@ -57,7 +57,7 @@ Both links open an AnonDrop page. Click the download button, then confirm **"I u
 
 | Download | Size | What it is |
 | --- | ---: | --- |
-| [Offline app (ZIP)](https://anondrop.net/hfzf5a4litzdg43ucwwa) | 1,646,963 bytes | The full AEGIS v1.0 app, 28 files. Unzip, then open `aegis/index.html` in Chrome, Edge, Firefox or Safari. It works from a folder or a USB stick. |
+| [Offline app (ZIP)](https://anondrop.net/au4jaew6s47powuhyq6q) | 1,641,851 bytes | The full AEGIS v1.0 app, 28 files. Unzip, then open `aegis/index.html` in Chrome, Edge, Firefox or Safari. It works from a folder or a USB stick. |
 | [Live USB image (ISO)](https://anondrop.net/zlegsfwm55io3m7cbv3a) | 444,088,320 bytes | A bootable x86_64 image that starts a PC straight into AEGIS, full screen, from a USB stick. Legacy BIOS and UEFI. Read-only, no install, no network. |
 
 The live ISO is not in git because it is over the GitHub 100 MB file limit. Write it to a USB stick as a raw image (DD mode). Writing erases the whole USB stick.
